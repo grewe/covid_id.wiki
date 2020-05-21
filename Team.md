@@ -24,8 +24,8 @@
 
 
 ### Crowd Density
-* [Dikshant Pravin Jain](mailto:djain7@horizon.csueastbay.edu)
 * [Buhmit Patel](mailto:bpatel48@horizon.csueastbay.edu)
+* [Dikshant Pravin Jain](mailto:djain7@horizon.csueastbay.edu)
 * [Jamie Ngyuen](mailto:jnguyen127@horizon.csueastbay.edu)
 * [Allen Shahshahani](mailto:ashahshahani@scu.edu)
 
