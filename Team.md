@@ -36,7 +36,7 @@
 
 
 _**Tentative**_
-* P1-4:  Shivali Choudhary, Kunjkumar Patel, Bhumit Patel
+*  _Shivali Choudhary, Kunjkumar Patel, Bhumit Patel_
 
 _**Joining in Fall**_
 * Mayur Rajendra Giri 
