@@ -4,11 +4,9 @@
 * [Professor Lynne Grewe](mailto:lynne.grewe@csueastbay.edu)
 * [Chengzhi Hu](mailto:chu8@horizon.csueastbay.edu),  iLab Alumni
 
-### Mask Detection Team
+### Social (Personal) Distancing Team
 * [Divya Gupta](mailto:dgupta8@horizon.csueastbay.edu)
 * [Subhangi Asati](mailto:sasati2@horizon.csueastbay.edu)
-* [Emmanuel Gallegos](mailto:gallegos@ieee.org)
-* [Jake Shahshahani](mailto:jake.shahshahani@gmail.com)
 
 ### Visualization + Infrastructure Team
 * [Subhangi Asati](mailto:sasati2@horizon.csueastbay.edu)
@@ -17,26 +15,28 @@
 * [Jamie Ngyuen](mailto:jnguyen127@horizon.csueastbay.edu)
 
 
-### Social (Personal) Distancing Team
-* [Ces Kemil](mailto:cke@horizon.csueastbay.edu)
-* *_[Buhmit Patel](mailto:bpatel48@horizon.csueastbay.edu)_ or Krishna?
 
+### Mask Detection Team
+* [Cemil Kes](mailto:cke@horizon.csueastbay.edu)
+* [Krishna Tank](mailto:ktank@horizon.csueastbay.edu) or Kunjkumar??
+* [Jake Shahshahani](mailto:jake.shahshahani@gmail.com)
 
 
 
 ### Crowd Density
 * [Dikshant Pravin Jain](mailto:djain7@horizon.csueastbay.edu)
-* [Krishna Tank](mailto:ktank@horizon.csueastbay.edu)   OR Bhumit?
+* [Buhmit Patel](mailto:bpatel48@horizon.csueastbay.edu)
 * [Jamie Ngyuen](mailto:jnguyen127@horizon.csueastbay.edu)
 * [Allen Shahshahani](mailto:ashahshahani@scu.edu)
 
 ### IR Fever Detection
 * _* [Shivali Choudhary](mailto:schoudhary7@horizon.csueastbay.edu)_
-* _* [Kunjkumar Patel](mailto:kpatel93@horizon.csueatbay.edu)_
+* _* [Kunjkumar Patel](mailto:kpatel93@horizon.csueatbay.edu)_ or Krishna???
+* [Emmanuel Gallegos](mailto:gallegos@ieee.org)
 
 
 _**Tentative**_
-*  _Shivali Choudhary, Kunjkumar Patel, Bhumit Patel_
+*  Krishna, Kunjkumar Patel
 
 _**Joining in Fall**_
 * Mayur Rajendra Giri 
