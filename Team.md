@@ -18,7 +18,7 @@
 
 ### Mask Detection Team
 * [Cemil Kes](mailto:cke@horizon.csueastbay.edu)
-* [Krishna Tank](mailto:ktank@horizon.csueastbay.edu) or Kunjkumar??
+* [Krishna Tank](mailto:ktank@horizon.csueastbay.edu)  
 * [Jake Shahshahani](mailto:jake.shahshahani@gmail.com)
 
 
@@ -31,7 +31,7 @@
 
 ### IR Fever Detection
 * _* [Shivali Choudhary](mailto:schoudhary7@horizon.csueastbay.edu)_
-* _* [Kunjkumar Patel](mailto:kpatel93@horizon.csueatbay.edu)_ or Krishna???
+* _* [Kunjkumar Patel](mailto:kpatel93@horizon.csueatbay.edu)_  
 * [Emmanuel Gallegos](mailto:gallegos@ieee.org)
 
 
