@@ -1,4 +1,5 @@
-## Covid ID mission statement
+## Covid ID mission statement  ![image](https://user-images.githubusercontent.com/11790686/82628915-0db28800-9ba3-11ea-817d-a0dcfe447ad7.png)
+
 Covid ID is a project out of [iLab](http://borg.csueastbay.edu/~grewe/ilab/index.html) associated with Computer Science at California State University East Bay to explore how Computer Vision and Machine Learning can be used to assist the general public with situation awareness as it relates to Covid-19.   Initially a multi-faceted approach will be taken that explores different detection modules that would assist a user with understanding potential risks related to geographical locations.   
 
 First Stage will be a proof of concept to explore different situation awareness detection modules including Mask Detection, Crowd Density Estimation, Personal Distance Measurement and potentially IR Fever Detection.  Different Artificial Intelligent  and Statistical Pattern Recognition Techniques along with Computer Vision Algorithms will be explored for application in each of the detection modules.   Machine Learning is one of the techniques that will be considered necessitating probable generation of appropriate datasets.   Modern AI, CV and ML frameworks will be utilized.  Where possible Cloud Resources will be featured.
