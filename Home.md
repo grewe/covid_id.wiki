@@ -1,3 +1,4 @@
+![image](https://user-images.githubusercontent.com/11790686/82516538-e50d8e00-9acf-11ea-8903-0070f5ddf348.png)
 covid_id is a research project to assist the general public regarding COVID-19 using crowdsourced information featuring Computer Vision and Machine Learning.   This application is currently under development as part of [iLab @ California State University East Bay](http://borg.csueastbay.edu/~grewe/ilab/index.html)
 
 Contact: [Professor Lynne Grewe](mailto:lynne.grewe@csueastbay.edu)
