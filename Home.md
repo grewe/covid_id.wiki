@@ -3,6 +3,12 @@ covid ID is a research project to assist the general public regarding COVID-19 u
 
 Contact: [Professor Lynne Grewe](mailto:lynne.grewe@csueastbay.edu)
 
+
+Project Modules  
+
+ <[Mask Detection](https://github.com/grewe/covidID_mask)>   |    <[Crowd Density Estimation](https://github.com/grewe/covidID_crowd)>   |  <[IR Fever detection](https://github.com/grewe/covidID_fever)>   |   <[Social Distancing](https://github.com/grewe/covidID_SocDist)>    |  <[Visualization & Infrastructure](https://github.com/grewe/covid_id)>
+
+
 ![image](https://user-images.githubusercontent.com/11790686/81128838-2f4f1680-8ef7-11ea-80c0-9ac769b2bb6e.png)
 
 
