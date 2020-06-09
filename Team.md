@@ -8,7 +8,7 @@
 * [Divya Gupta](mailto:dgupta8@horizon.csueastbay.edu)
 * [Subhangi Asati](mailto:sasati2@horizon.csueastbay.edu)
 
-### [Visualization + Infrastructure Team] (https://github.com/grewe/covid_id)
+### [Visualization + Infrastructure Team](https://github.com/grewe/covid_id)
 * [Subhangi Asati](mailto:sasati2@horizon.csueastbay.edu)
 * [Divya Gupta](mailto:dgupta8@horizon.csueastbay.edu)
 * [Emmanuel Gallegos](mailto:gallegos@ieee.org)
@@ -16,20 +16,20 @@
 
 
 
-### [Mask Detection Team](https://github.com/grewe/covidID_Mask
+### [Mask Detection Team](https://github.com/grewe/covidID_mask)
 * [Cemil Kes](mailto:cke@horizon.csueastbay.edu)
 * [Krishna Tank](mailto:ktank@horizon.csueastbay.edu)  
 * [Jake Shahshahani](mailto:jake.shahshahani@gmail.com)
 
 
 
-### Crowd Density
+### [Crowd Density](https://github.com/grewe/covidID_crowd)
 * [Buhmit Patel](mailto:bpatel48@horizon.csueastbay.edu)
 * [Kunjkumar Patel](mailto:kpatel93@horizon.csueatbay.edu)
 * [Jamie Ngyuen](mailto:jnguyen127@horizon.csueastbay.edu)
 * [Allen Shahshahani](mailto:ashahshahani@scu.edu)
 
-### IR Fever Detection
+### [IR Fever Detection](https://github.com/grewe/covidID_fever)
 * [Shivali Choudhary](mailto:schoudhary7@horizon.csueastbay.edu)
 * [Dikshant Pravin Jain](mailto:djain7@horizon.csueastbay.edu)
 * [Emmanuel Gallegos](mailto:gallegos@ieee.org)
