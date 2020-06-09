@@ -4,11 +4,11 @@
 * [Professor Lynne Grewe](mailto:lynne.grewe@csueastbay.edu)
 * [Chengzhi Hu](mailto:chu8@horizon.csueastbay.edu),  iLab Alumni
 
-### Person (Social) Distancing Team
+### [Social (person) Distancing Team](https://github.com/grewe/covidID_SocDist)
 * [Divya Gupta](mailto:dgupta8@horizon.csueastbay.edu)
 * [Subhangi Asati](mailto:sasati2@horizon.csueastbay.edu)
 
-### Visualization + Infrastructure Team
+### [Visualization + Infrastructure Team] (https://github.com/grewe/covid_id)
 * [Subhangi Asati](mailto:sasati2@horizon.csueastbay.edu)
 * [Divya Gupta](mailto:dgupta8@horizon.csueastbay.edu)
 * [Emmanuel Gallegos](mailto:gallegos@ieee.org)
@@ -16,7 +16,7 @@
 
 
 
-### Mask Detection Team
+### [Mask Detection Team](https://github.com/grewe/covidID_Mask
 * [Cemil Kes](mailto:cke@horizon.csueastbay.edu)
 * [Krishna Tank](mailto:ktank@horizon.csueastbay.edu)  
 * [Jake Shahshahani](mailto:jake.shahshahani@gmail.com)
