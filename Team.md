@@ -7,10 +7,12 @@
 ### [Social (person) Distancing Team](https://github.com/grewe/covidID_SocDist)
 * [Divya Gupta](mailto:dgupta8@horizon.csueastbay.edu)
 * [Subhangi Asati](mailto:sasati2@horizon.csueastbay.edu)
+* [Sahil Sutaria]()
 
 ### [Visualization + Infrastructure Team](https://github.com/grewe/covid_id)
 * [Subhangi Asati](mailto:sasati2@horizon.csueastbay.edu)
 * [Divya Gupta](mailto:dgupta8@horizon.csueastbay.edu)
+* [Rohan]()
 * [Emmanuel Gallegos](mailto:gallegos@ieee.org)
 * [Jamie Ngyuen](mailto:jnguyen127@horizon.csueastbay.edu)
 
@@ -19,6 +21,7 @@
 ### [Mask Detection Team](https://github.com/grewe/covidID_mask)
 * [Cemil Kes](mailto:cke@horizon.csueastbay.edu)
 * [Krishna Tank](mailto:ktank@horizon.csueastbay.edu)  
+* [Maithri House]()
 * [Jake Shahshahani](mailto:jake.shahshahani@gmail.com)
 
 
