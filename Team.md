@@ -12,7 +12,7 @@
 ### [Visualization + Infrastructure Team](https://github.com/grewe/covid_id)
 * [Subhangi Asati](mailto:sasati2@horizon.csueastbay.edu)
 * [Divya Gupta](mailto:dgupta8@horizon.csueastbay.edu)
-* [Rohan]()
+* [Rohan Maisuria]()
 * [Emmanuel Gallegos](mailto:gallegos@ieee.org)
 * [Jamie Ngyuen](mailto:jnguyen127@horizon.csueastbay.edu)
 
