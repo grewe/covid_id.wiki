@@ -36,6 +36,7 @@
 * [Shivali Choudhary](mailto:schoudhary7@horizon.csueastbay.edu)
 * [Dikshant Pravin Jain](mailto:djain7@horizon.csueastbay.edu)
 * [Emmanuel Gallegos](mailto:gallegos@ieee.org)
+* [Rohan Maisuria]()
 
 
 
