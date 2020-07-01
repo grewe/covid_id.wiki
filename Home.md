@@ -6,7 +6,7 @@ Contact: [Professor Lynne Grewe](mailto:lynne.grewe@csueastbay.edu)
 
 Project Modules  
 
- <[Mask Detection](https://github.com/grewe/covidID_mask)>   |    <[Crowd Density Estimation](https://github.com/grewe/covidID_crowd)>   |  <[IR Fever detection](https://github.com/grewe/covidID_fever)>   |   <[Social Distancing](https://github.com/grewe/covidID_SocDist)>    |  <[Visualization & Infrastructure](https://github.com/grewe/covid_id)>
+ <[Mask Detection](https://github.com/grewe/covidID_mask)>   |    <[Crowd Density Estimation](https://github.com/grewe/covidID_crowd)>   |  <[IR detection](https://github.com/grewe/covidID_fever)>   |   <[Social Distancing](https://github.com/grewe/covidID_SocDist)>    |  <[Visualization & Infrastructure](https://github.com/grewe/covid_id)>
 
 
 ![image](https://user-images.githubusercontent.com/11790686/86282454-1def5700-bb94-11ea-9bee-57bcb41ed8e0.png)
