@@ -9,7 +9,8 @@ Project Modules
  <[Mask Detection](https://github.com/grewe/covidID_mask)>   |    <[Crowd Density Estimation](https://github.com/grewe/covidID_crowd)>   |  <[IR Fever detection](https://github.com/grewe/covidID_fever)>   |   <[Social Distancing](https://github.com/grewe/covidID_SocDist)>    |  <[Visualization & Infrastructure](https://github.com/grewe/covid_id)>
 
 
-![image](https://user-images.githubusercontent.com/11790686/81128838-2f4f1680-8ef7-11ea-80c0-9ac769b2bb6e.png)
+![image](https://user-images.githubusercontent.com/11790686/86282454-1def5700-bb94-11ea-9bee-57bcb41ed8e0.png)
+
 
 
 
