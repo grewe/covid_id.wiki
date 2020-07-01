@@ -32,7 +32,7 @@
 * [Jamie Ngyuen](mailto:jnguyen127@horizon.csueastbay.edu)
 * [Allen Shahshahani](mailto:ashahshahani@scu.edu)
 
-### [IR Fever Detection](https://github.com/grewe/covidID_fever)
+### [IR Detection](https://github.com/grewe/covidID_fever)
 * [Shivali Choudhary](mailto:schoudhary7@horizon.csueastbay.edu)
 * [Dikshant Pravin Jain](mailto:djain7@horizon.csueastbay.edu)
 * [Emmanuel Gallegos](mailto:gallegos@ieee.org)
