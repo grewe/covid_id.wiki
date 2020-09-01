@@ -4,23 +4,15 @@
 * [Professor Lynne Grewe](mailto:lynne.grewe@csueastbay.edu)
 * [Chengzhi Hu](mailto:chu8@horizon.csueastbay.edu),  iLab Alumni
 
+
 ### [Social (person) Distancing Team](https://github.com/grewe/covidID_SocDist)
 * [Divya Gupta](mailto:dgupta8@horizon.csueastbay.edu)
 * [Subhangi Asati](mailto:sasati2@horizon.csueastbay.edu)
-* [Sahil Sutaria]()
-
-### [Visualization + Infrastructure Team](https://github.com/grewe/covid_id)
-* [Subhangi Asati](mailto:sasati2@horizon.csueastbay.edu)
-* [Divya Gupta](mailto:dgupta8@horizon.csueastbay.edu)
-* [Rohan Maisuria]()
-* [Emmanuel Gallegos](mailto:gallegos@ieee.org)
-* [Jamie Ngyuen](mailto:jnguyen127@horizon.csueastbay.edu)
-
+* [Manasi Rajiv Weginwar](mailto:mweginwar@horizon.csueastbay.edu) - joined in Fall
 
 
 ### [Mask Detection Team](https://github.com/grewe/covidID_mask)
 * [Cemil Kes](mailto:cke@horizon.csueastbay.edu)
-* [Krishna Tank](mailto:ktank@horizon.csueastbay.edu)  
 * [Maithri House]()
 * [Jake Shahshahani](mailto:jake.shahshahani@gmail.com)
 
@@ -32,15 +24,27 @@
 * [Jamie Ngyuen](mailto:jnguyen127@horizon.csueastbay.edu)
 * [Allen Shahshahani](mailto:ashahshahani@scu.edu)
 
+
 ### [IR Detection](https://github.com/grewe/covidID_fever)
 * [Shivali Choudhary](mailto:schoudhary7@horizon.csueastbay.edu)
 * [Dikshant Pravin Jain](mailto:djain7@horizon.csueastbay.edu)
 * [Emmanuel Gallegos](mailto:gallegos@ieee.org)
-* [Rohan Maisuria]()
+* [Phillip Aguilera](mailto:aguilera.phillip@gmail.com)
 
 
 
-_**Joining in Fall**_
-* Mayur Rajendra Giri 
-* Gaurang Nilesh Suki
+### [Visualization + Infrastructure Team](https://github.com/grewe/covid_id)
+* [Emmanuel Gallegos](mailto:gallegos@ieee.org)
+* [Subhangi Asati](mailto:sasati2@horizon.csueastbay.edu)
+* [Shivali Choudhary](mailto:schoudhary7@horizon.csueastbay.edu)
+* [Phillip Aguilera](mailto:aguilera.phillip@gmail.com)
+* [Divya Gupta](mailto:dgupta8@horizon.csueastbay.edu)
+* [Jamie Ngyuen](mailto:jnguyen127@horizon.csueastbay.edu)
+* [Jake Shahshahani](mailto:jake.shahshahani@gmail.com)
+
+
+_**Special Thanks**_
+*  to Rohan Maisuria for his early contributions to the IR team
+
+
 
